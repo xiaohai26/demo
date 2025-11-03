@@ -1,0 +1,37 @@
+# 编译产物与Maven产物
+target/
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE配置文件（IntelliJ IDEA）
+.idea/
+*.iml
+
+# 临时数据文件与非源码文件
+*.dat
+text.txt
+HELP.md
+
+# 其他IDE与工具配置（按需保留，若未使用可删除）
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
